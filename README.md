@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kavi 🇱🇰 — Kapruka AI Shopping Assistant
 
-## Getting Started
+> A full-screen AI shopping chat for Kapruka, Sri Lanka's #1 gifting platform.
 
-First, run the development server:
+**Live demo:** deploy your own in 5 minutes — see [DEPLOY.md](./DEPLOY.md)
+
+## Features
+
+- 💬 Immersive full-screen chat UI (dark gold aesthetic)
+- 🔍 AI-powered product discovery via Kapruka MCP
+- 🛒 Multi-item cart with quantity controls
+- 🚚 Real-time delivery availability checking
+- 💳 Guest checkout → direct payment URL
+- 🎁 Gift messaging support
+- 📦 Order tracking
+- 🇱🇰 Sinhala (සිංහල) + Tanglish language support
+- ⚡ Streaming responses with live tool-call status
+
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# 1. Get a free Groq API key at console.groq.com (no credit card)
+# 2. Clone and run:
+git clone https://github.com/YOUR_USERNAME/kapruka-ai
+cd kapruka-ai
+echo "GROQ_API_KEY=gsk_your_key" > .env.local
+npm install && npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Layer | Tech | Cost |
+|-------|------|------|
+| Frontend | Next.js 16 + Tailwind v4 | Free |
+| AI | Groq (Llama 3.3 70B) | Free tier |
+| Shopping | Kapruka MCP (`mcp.kapruka.com/mcp`) | Free |
+| Hosting | Vercel | Free hobby tier |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Total cost to run: $0**
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [DEPLOY.md](./DEPLOY.md) for step-by-step Vercel deployment instructions.

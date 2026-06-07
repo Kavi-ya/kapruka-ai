@@ -1,6 +1,13 @@
-.env.local
+# env — NEVER commit
 .env
-node_modules/
+.env.local
+.env*.local
+
+# build output
 .next/
 .vercel/
+node_modules/
+
+# misc
 *.log
+.DS_Store
